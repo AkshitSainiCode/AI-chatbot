@@ -23,7 +23,7 @@ export function Header({ onToggleSidebar }: HeaderProps) {
         <div className="flex items-center gap-3">
           <CpuChipIcon className="h-8 w-8 text-blue-600" />
           <h1 className="text-xl font-bold text-gray-900 dark:text-gray-100">
-            AI Interface
+            AI Application
           </h1>
         </div>
       </div>
